@@ -1,0 +1,15 @@
+HOW TO RUN
+
+1) Open the notebook:
+   code/lupin_model_veena_lohiya_masters_thesis.ipynb
+
+2) Run all cells from top to bottom.
+
+3) Required input files must exist:
+   data/raw/Muencheberg2019.csv
+   data/raw/1977_164_4.csv
+
+4) Outputs will be created automatically:
+   results/figures/
+   results/tables/
+   data/processed/
